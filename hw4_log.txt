@@ -1,0 +1,70 @@
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  Apr 29 20:09 2026
+[150000] GENERATOR: address=3328 data_in=a9 expected=a9
+[150000] GENERATOR: address=fcb8 data_in=ee expected=ee
+[150000] GENERATOR: address=b45c data_in=ab expected=1ab
+[150000] GENERATOR: address=d47 data_in=f9 expected=f9
+[150000] GENERATOR: address=c3c2 data_in=f6 expected=f6
+[150000] GENERATOR: address=e2d2 data_in=f5 expected=f5
+[150000] GENERATOR: address=c2c5 data_in=2b expected=2b
+[150000] GENERATOR: address=c439 data_in=7d expected=7d
+[150000] GENERATOR: address=5ca2 data_in=96 expected=96
+[150000] GENERATOR: address=4700 data_in=19 expected=119
+[250000] DRIVER WRITE: address=3328 data_in=a9
+[350000] DRIVER READ: address=3328
+[450000] MONITOR: data_out=a9
+[450000] DATA_OUT = a9
+[450000] PASS: address=3328 data_in=a9 expected=a9 actual=a9
+[550000] DRIVER WRITE: address=fcb8 data_in=ee
+[650000] DRIVER READ: address=fcb8
+[750000] MONITOR: data_out=ee
+[750000] DATA_OUT = ee
+[750000] PASS: address=fcb8 data_in=ee expected=ee actual=ee
+[850000] DRIVER WRITE: address=b45c data_in=ab
+[950000] DRIVER READ: address=b45c
+[1050000] MONITOR: data_out=1ab
+[1050000] DATA_OUT = 1ab
+[1050000] PASS: address=b45c data_in=ab expected=1ab actual=1ab
+[1150000] DRIVER WRITE: address=d47 data_in=f9
+[1250000] DRIVER READ: address=d47
+[1350000] MONITOR: data_out=f9
+[1350000] DATA_OUT = f9
+[1350000] PASS: address=d47 data_in=f9 expected=f9 actual=f9
+[1450000] DRIVER WRITE: address=c3c2 data_in=f6
+[1550000] DRIVER READ: address=c3c2
+[1650000] MONITOR: data_out=f6
+[1650000] DATA_OUT = f6
+[1650000] PASS: address=c3c2 data_in=f6 expected=f6 actual=f6
+[1750000] DRIVER WRITE: address=e2d2 data_in=f5
+[1850000] DRIVER READ: address=e2d2
+[1950000] MONITOR: data_out=f5
+[1950000] DATA_OUT = f5
+[1950000] PASS: address=e2d2 data_in=f5 expected=f5 actual=f5
+[2050000] DRIVER WRITE: address=c2c5 data_in=2b
+[2150000] DRIVER READ: address=c2c5
+[2250000] MONITOR: data_out=2b
+[2250000] DATA_OUT = 2b
+[2250000] PASS: address=c2c5 data_in=2b expected=2b actual=2b
+[2350000] DRIVER WRITE: address=c439 data_in=7d
+[2450000] DRIVER READ: address=c439
+[2550000] MONITOR: data_out=7d
+[2550000] DATA_OUT = 7d
+[2550000] PASS: address=c439 data_in=7d expected=7d actual=7d
+[2650000] DRIVER WRITE: address=5ca2 data_in=96
+[2750000] DRIVER READ: address=5ca2
+[2850000] MONITOR: data_out=96
+[2850000] DATA_OUT = 96
+[2850000] PASS: address=5ca2 data_in=96 expected=96 actual=96
+[2950000] DRIVER WRITE: address=4700 data_in=19
+[3050000] DRIVER READ: address=4700
+[3150000] MONITOR: data_out=119
+[3150000] DATA_OUT = 119
+[3150000] PASS: address=4700 data_in=19 expected=119 actual=119
+[3150000] TOTAL ERRORS = 0
+$finish called from file "test.sv", line 32.
+$finish at simulation time              3350000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 3350000 ps
+CPU Time:      0.340 seconds;       Data structure size:   0.0Mb
+Wed Apr 29 20:09:26 2026

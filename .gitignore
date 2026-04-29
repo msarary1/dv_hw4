@@ -1,0 +1,11 @@
+csrc/
+simv
+simv.daidir/
+ucli.key
+*.vcd
+*.fsdb
+*.log
+verdiLog/
+novas.*
+nWaveLog/
+vfastLog/
