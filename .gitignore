@@ -1,11 +1,12 @@
-csrc/
 simv
 simv.daidir/
-ucli.key
+csrc/
+*.log
 *.vcd
 *.fsdb
-*.log
+*.key
+*.bak
+DVEfiles/
 verdiLog/
 novas.*
-nWaveLog/
-vfastLog/
+ucli.key
